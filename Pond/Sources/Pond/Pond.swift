@@ -30,7 +30,7 @@ import simd
 /// 水の上のもの (`Surface`) だけは水面を塗った後に重ねる — 浮いているものは水越しに
 /// 見ていない。
 final class Pond: Sketch {
-    var settings = SketchSettings(width: 1920, height: 1080, title: "pond")
+    static var settings = SketchSettings(width: 1920, height: 1080, title: "pond")
 
     // MARK: - 場面
 
@@ -84,7 +84,7 @@ final class Pond: Sketch {
         field = try? makeNumbers(count: Water.slotCount)
         field?.fill(0)
 
-        paint = try? makeShader(
+        paint = try? createShader(
             Water.field + Self.mirror, name: "water", values: startingValues,
             surfaces: [
                 "bed": .graphics(bedCanvas), "fish": .graphics(fishCanvas),

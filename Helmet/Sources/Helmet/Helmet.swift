@@ -13,7 +13,7 @@ import simd
 /// 読む段は作品側 (``GLTF``) にある。mokume は OBJ しか読まないので、そこは
 /// 回避してから**回避できない場所**を測るのが狙いである。
 final class Helmet: Sketch {
-    var settings = SketchSettings(width: 960, height: 540, title: "helmet")
+    static var settings = SketchSettings(width: 960, height: 540, title: "helmet")
 
     static var modelPath = "upstream/models/DamagedHelmet/DamagedHelmet.gltf"
 

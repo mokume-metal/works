@@ -28,7 +28,7 @@ import simd
 /// 絵の側でも守るために、畳み終わり (拍 32 の直前) と数え始め (拍 0 の直後) は
 /// どちらも「地と手引きだけ」に着く — 打点の反転も拍 0 では出さない。
 final class Tempo: Sketch {
-    var settings = SketchSettings(width: 1920, height: 1080, title: "tempo")
+    static var settings = SketchSettings(width: 1920, height: 1080, title: "tempo")
 
     // MARK: - 時計の操作 (時刻そのものは mokume の `time`)
 

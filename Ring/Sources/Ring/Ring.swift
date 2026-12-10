@@ -20,7 +20,7 @@ import mokume
 /// WEBGL の中央原点を左上へ戻す 1 行で、mokume の原点は初めから左上である
 /// (Solids では逆に 1 行増えた)。
 final class Ring: Sketch {
-    var settings = SketchSettings(width: 720, height: 400, title: "ring")
+    static var settings = SketchSettings(width: 720, height: 400, title: "ring")
 
     /// 原典の `insideRadius` / `outsideRadius`。
     private static let insideRadius: Float = 100

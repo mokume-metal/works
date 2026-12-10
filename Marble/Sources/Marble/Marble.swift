@@ -24,7 +24,7 @@ import simd
 /// 指数は足し算**になり、透過率は掛け算になる (Lambert–Beer)。藍と臙脂が重なれば紫に
 /// 沈み、どれだけ重ねても白へ飛ばない。`mix` でも加算でもこうはならない。
 final class Marble: Sketch {
-    var settings = SketchSettings(width: 1920, height: 1080, title: "marble")
+    static var settings = SketchSettings(width: 1920, height: 1080, title: "marble")
 
     /// 顔料の格子 1 マスが画面の何画素か。**顔料は画素と同じ細かさ**なので 1 である。
     private var inkCell: Float { Float(settings.width) / Float(Fluid.inkColumns) }
@@ -53,7 +53,7 @@ final class Marble: Sketch {
         noiseDetail(4, 0.55)
         fluid = Fluid(on: self)
         do {
-            paint = try makeShader(Self.surface, name: "marble", values: startingValues)
+            paint = try createShader(Self.surface, name: "marble", values: startingValues)
         } catch {
             FileHandle.standardError.write(Data("marble: 塗りを組み立てられない — \(error)\n".utf8))
         }

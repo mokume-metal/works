@@ -30,7 +30,7 @@ import simd
 /// 硝子の中へ閉じ込められる。** 手で描いた虹には出せない、光線を追ったからこそ
 /// 出る絵である。
 final class Prism: Sketch {
-    var settings = SketchSettings(width: 1920, height: 1080, title: "prism")
+    static var settings = SketchSettings(width: 1920, height: 1080, title: "prism")
 
     // MARK: - 場面
 

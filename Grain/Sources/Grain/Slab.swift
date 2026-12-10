@@ -20,7 +20,7 @@ import mokume
 /// ときの寸法そのままなので、`box(520, 26, 300)` なら x は −260…260 を取る —
 /// 板の座標へ直すのに寸法が要るから、下の ``span`` を断片へ渡している。
 final class Slab: Sketch {
-    var settings = SketchSettings(width: 1280, height: 720, title: "grain — slab")
+    static var settings = SketchSettings(width: 1280, height: 720, title: "grain — slab")
 
     /// 板の寸法。**断片にも同じ数が要る**ので 1 か所に持つ (`shapePosition` は
     /// 形を置いたときの寸法そのままの値を返すため、0…1 へ直すのに割る数が要る)。
@@ -30,7 +30,7 @@ final class Slab: Sketch {
 
     func setup() {
         // 2D の板と同じ作りを断片へ移したもの
-        wood = try? makeShader(
+        wood = try? createShader(
             """
             static inline float mokume_hash(float2 p) {
                 float3 q = fract(float3(p.xyx) * float3(0.1031, 0.1030, 0.0973));

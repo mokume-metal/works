@@ -22,7 +22,7 @@ import simd
 /// 同じだった。ここでは**掘った穴も積んだ塔も世界に残る**ので、フレームをまたいで
 /// 状態が積み上がる。同じフレーム番号から同じ絵が出るのは**触っていない限り**である
 final class Quarry: Sketch {
-    var settings = SketchSettings(width: 1280, height: 720, title: "quarry")
+    static var settings = SketchSettings(width: 1280, height: 720, title: "quarry")
 
     // MARK: - 世界
 

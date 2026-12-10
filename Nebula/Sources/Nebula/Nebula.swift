@@ -31,7 +31,7 @@ import mokume
 /// 板が edge-on になって痩せる。だから振れ幅は小さく取り、立体感は**奥行きの遠近と
 /// 小さな視差**から出す。
 final class Nebula: Sketch {
-    var settings = SketchSettings(width: 3840, height: 2160, title: "nebula")
+    static var settings = SketchSettings(width: 3840, height: 2160, title: "nebula")
 
     /// 同時に持てる粒の数。**撒き切って寿命が尽きないので、これがそのまま見えている数。**
     private let capacity = 1_000_000

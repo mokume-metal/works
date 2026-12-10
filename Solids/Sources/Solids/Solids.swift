@@ -21,7 +21,7 @@ import mokume
 /// 4. `ellipsoid()` が無いので `scale` + `sphere` で作る
 /// 5. モデルは自作のもの (原典は NASA の astronaut.obj を読む)
 final class Solids: Sketch {
-    var settings = SketchSettings(width: 710, height: 400, title: "solids")
+    static var settings = SketchSettings(width: 710, height: 400, title: "solids")
 
     /// 原典の `normalMaterial()` の代わり。**無いので自分で書く** (``NormalPaint``)。
     private var normalPaint: Shader?
@@ -36,7 +36,7 @@ final class Solids: Sketch {
 
     func setup() {
         // 原典の `normalMaterial()` に当たるもの
-        normalPaint = try? makeShader(NormalPaint.body, name: "normal")
+        normalPaint = try? createShader(NormalPaint.body, name: "normal")
 
         // 原典の `astronaut = await loadModel('/assets/astronaut.obj')`。
         //

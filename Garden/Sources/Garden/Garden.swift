@@ -19,7 +19,7 @@ import mokume
 /// ([mokume#723](https://github.com/mokume-metal/mokume/issues/723)) が入ったので、
 /// 立ち上がりを自分で持つ必要が無くなり、原典と同じ `mousePressed()` が書ける。
 final class Garden: Sketch {
-    var settings = SketchSettings(width: 400, height: 400, title: "garden")
+    static var settings = SketchSettings(width: 400, height: 400, title: "garden")
 
     /// 咲いている花。原典の `let flowers = [];` に当たる。
     ///

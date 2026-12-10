@@ -20,7 +20,7 @@ mokume watch Pond -c release  # 保存したら作り直して差し替える
 mokume mcp Pond               # 走っているスケッチを外から観測する
 ```
 
-**`-c release` を付ける。** `run` / `watch` の既定は debug で、そこでは 43.7fps まで落ちる (下記「速さ」)。
+**release で走らせる。** debug では 43.7fps まで落ちる (下記「速さ」)。`v0.45.0` から `run` / `watch` の既定が release になったので、いまは `-c release` を省いても同じである (それまでは既定が debug だった)。
 
 ## 触る
 
@@ -75,6 +75,12 @@ mokume mcp Pond               # 走っているスケッチを外から観測す
 ### v0.38.0 で動いたもの
 
 **コードは 1 行も直していない。** `mokume render --fps 30 --seconds 3` の 90 枚を `v0.26.0` の書き出しと画素ごとに突き合わせた。 90 枚とも動いたが、動いたのは波紋の輪と蓮の葉の葉脈 — **細い線と楕円の縁だけ**である (差は最大 28 / 255)。`v0.31.0`〜`v0.32.0` の輪郭と細い線の被覆の修正 ([mokume#2913](https://github.com/mokume-metal/mokume/pull/2913)・[#2999](https://github.com/mokume-metal/mokume/pull/2999)) によると見ている。上の絵は貼り替えていない。
+
+### v0.56.1 で動いたもの
+
+**2 行を書き換えた。** `v0.53.0` から設定は型から 1 度だけ読まれ、インスタンスの `var settings` は**組めても黙って読まれない** (既定の 960×540 で立ち上がる) ので、`static var settings` にした。文字列から断片を作る口が `v0.39.0` で `makeShader(…)` から p5.js と同じ綴りの `createShader(…)` に改まったので、水面の断片を作る 1 箇所を書き換えた。**描き場所 (`Canvas`) の側は `makeShader(…)` のまま**なので、川床と鯉を焼く 2 箇所はそのままである (揃えて書き換えると `value of type 'Canvas' has no member 'createShader'` で止まる)。
+
+`mokume render --fps 30 --seconds 3` の 90 枚と `--fps 2 --seconds 60` の 120 枚を、`v0.38.0` の書き出しと画素ごとに突き合わせた。**絵は 1 ビットも動いていない。**
 
 ## 何がどう動いているか
 
