@@ -1,13 +1,13 @@
 {
-  "originHash" : "4b9123af5b0d89c75c92752c8f5c524c546704bd2c7b22a32df1e2d2a1d82fd5",
+  "originHash" : "8014af841cbc93d690f532a386811e66a15f95bec92c28b52c8c4513799d1af2",
   "pins" : [
     {
       "identity" : "mokume",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/mokume-metal/mokume.git",
       "state" : {
-        "revision" : "65c02c7843fd6915b74d87e0dc016d67bab529cc",
-        "version" : "0.38.0"
+        "revision" : "0dbe81764dd86f1a9dd04ac1c4a83eefa16613b6",
+        "version" : "0.56.1"
       }
     },
     {

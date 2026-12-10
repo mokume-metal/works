@@ -38,7 +38,7 @@ import simd
 /// 出る。** 時刻は mokume の `time` をそのまま読み、止める・飛ぶ・擦るは
 /// `pauseTime()` / `playTime()` / `jumpTime(_:)` で mokume の時計へ頼む。
 final class Cast: Sketch {
-    var settings = SketchSettings(width: 1920, height: 1080, title: "cast")
+    static var settings = SketchSettings(width: 1920, height: 1080, title: "cast")
 
     // MARK: - 時計の操作 (時刻そのものは mokume の `time`)
 

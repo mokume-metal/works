@@ -8,7 +8,7 @@ import simd
 /// Prism・Quarry・Marble にも目的や終わりは無かった。ここには始まりと終わりがあり、
 /// 相手がいる。
 final class Apex: Sketch {
-    var settings = SketchSettings(width: 1280, height: 720, title: "apex")
+    static var settings = SketchSettings(width: 1280, height: 720, title: "apex")
 
     // MARK: - 世界
 

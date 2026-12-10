@@ -6,7 +6,7 @@ import mokume
 /// 板は 1 枚ずつ別の木から挽いたものとして作る (種が違えば芯の位置も節も違う)。
 /// 木目そのものは焼いた絵として持ち、継ぎ目と光は描画の側で置く。
 final class Grain: Sketch {
-    var settings = SketchSettings(width: 1280, height: 720, title: "grain")
+    static var settings = SketchSettings(width: 1280, height: 720, title: "grain")
 
     /// 板の枚数。
     private let plankCount = 6
